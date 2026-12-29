@@ -104,7 +104,7 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 ## [6b_function_approximation_practical.ipynb](notebooks/6b_function_approximation_practical.ipynb)
 
 - [open] P1 — cell 8, 10, 12–13 — The neural Q-learning example substitutes perturbed state coordinates for action values and never trains hidden layers. — Implement action-conditioned or per-action outputs with actual semi-gradient Q-learning and withdraw the claimed divergence demonstration.
-- [open] P1 — cell 6, 8, 12 — Several interaction loops discard truncation and may step beyond episode boundaries. — Read both termination and truncation flags, stop on either, and preserve their distinct bootstrap treatment.
+- [open] P1 — cell 6, 8, 12 — Several interaction loops discard truncation and may step beyond episode boundaries. — Read both termination and truncation flags, stop on either, and preserve their distinct bootstrap treatment. (Cell 12 is corrected: its evaluation loop now stops on either flag. Cells 6 and 8 remain.)
 - [open] P2 — cell 4 — Tile coding silently wraps nonperiodic CartPole coordinates. — Use offset grids with explicit boundary handling or justify genuinely periodic coordinates.
 
 ## [7a_deep_q_networks.ipynb](notebooks/7a_deep_q_networks.ipynb)
