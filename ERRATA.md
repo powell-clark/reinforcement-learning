@@ -115,9 +115,9 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [7b_dqn_practical.ipynb](notebooks/7b_dqn_practical.ipynb)
 
-- [open] P1 — cell 7, 9 — External time-limit truncation is treated as terminal for bootstrapping and the introductory task hides a reward-changing horizon. — Separate episode boundaries from bootstrap masks, bootstrap through external truncation, and include remaining time for a task-defined horizon.
-- [open] P2 — cell 15 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
-- [open] P2 — cell 7, 16 — Exploration decay is described per episode but applied per optimizer update. — Move decay to episode boundaries or document the actual update-based schedule and its speed.
+- [fixed] P1 — cell 7, 9 — External time-limit truncation is treated as terminal for bootstrapping and the introductory task hides a reward-changing horizon. — Separate episode boundaries from bootstrap masks, bootstrap through external truncation, and include remaining time for a task-defined horizon.
+- [fixed] P2 — cell 15 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
+- [fixed] P2 — cell 7, 16 — Exploration decay is described per episode but applied per optimizer update. — Move decay to episode boundaries or document the actual update-based schedule and its speed.
 
 ## [8a_policy_gradients_theory.ipynb](notebooks/8a_policy_gradients_theory.ipynb)
 
