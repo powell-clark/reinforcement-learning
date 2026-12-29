@@ -103,9 +103,10 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [6b_function_approximation_practical.ipynb](notebooks/6b_function_approximation_practical.ipynb)
 
-- [open] P1 — cell 8, 10, 12–13 — The neural Q-learning example substitutes perturbed state coordinates for action values and never trains hidden layers. — Implement action-conditioned or per-action outputs with actual semi-gradient Q-learning and withdraw the claimed divergence demonstration.
-- [open] P1 — cell 6, 8, 12 — Several interaction loops discard truncation and may step beyond episode boundaries. — Read both termination and truncation flags, stop on either, and preserve their distinct bootstrap treatment. (Cell 12 is corrected: its evaluation loop now stops on either flag. Cells 6 and 8 remain.)
-- [open] P2 — cell 4 — Tile coding silently wraps nonperiodic CartPole coordinates. — Use offset grids with explicit boundary handling or justify genuinely periodic coordinates.
+- [open] P1 — cell 8, 10, 12–13 — The neural Q-learning example substitutes perturbed state coordinates for action values and never trains hidden layers. — Implement action-conditioned or per-action outputs with actual semi-gradient Q-learning and withdraw the claimed divergence demonstration. (Cells 8, 10 and 12 are corrected: the network has one output per action and trains every layer, and cell 10 shows divergence on Baird's counterexample. The summary in cell 13 remains.)
+- [fixed] P1 — cell 6, 8, 12 — Several interaction loops discard truncation and may step beyond episode boundaries. — Read both termination and truncation flags, stop on either, and preserve their distinct bootstrap treatment.
+- [fixed] P1 — cell 4 — All eight tilings have the same boundaries, because each offset is a whole number of tile widths. — Offset each tiling by a fraction of one tile width, with an extra tile per dimension to cover the range.
+- [fixed] P2 — cell 4 — Tile coding silently wraps nonperiodic CartPole coordinates. — Use offset grids with explicit boundary handling or justify genuinely periodic coordinates.
 
 ## [7a_deep_q_networks.ipynb](notebooks/7a_deep_q_networks.ipynb)
 
