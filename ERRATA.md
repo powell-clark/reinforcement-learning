@@ -42,16 +42,16 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 - [open] P1 — cell 8 — The policy-iteration linear worst-case bound and bounded-monotone finite-convergence argument are unsupported. — Use the finite deterministic-policy argument with consistent tie handling and remove the claimed O(n) bound.
 - [open] P1 — cell 10 — The contraction example understates the iteration count by about twentyfold. — Use k ≥ 6 log(10)/−log(0.9), round up to 132, and distinguish relative error reduction from absolute decimal accuracy.
 - [open] P1 — cell 10, 12, 15 — Discounted, undiscounted, asynchronous and approximate convergence conditions are conflated. — State each method's assumptions separately, require γ < 1 for contraction, and remove unnecessary ergodicity and finite-horizon claims.
-- [open] P1 — cell 7 — The improvement diagram requires every action to exceed the old state value. — Require Q^π(s,π′(s)) ≥ V^π(s) for the selected new action at every state.
-- [open] P1 — cell 16 — The vectorized backup appends an incorrect axis to the transition tensor. — Specify array shapes and compute Q = (P * (R + gamma * V[None, None, :])).sum(axis=2).
+- [fixed] P1 — cell 7 — The improvement diagram requires every action to exceed the old state value. — Require Q^π(s,π′(s)) ≥ V^π(s) for the selected new action at every state, and mark that action in the diagram.
+- [fixed] P1 — cell 16 — The vectorized backup appends an incorrect axis to the transition tensor. — Specify array shapes and compute Q = (P * (R + gamma * V[None, None, :])).sum(axis=2).
 - [open] P2 — cell 14 — A synthetic runtime plot is used to support an empirical algorithm crossover threshold. — Label the plot schematic and remove empirical cutoffs or benchmark verified algorithms with specified models and tolerances.
 
 ## [2b_dp_practical.ipynb](notebooks/2b_dp_practical.ipynb)
 
-- [open] P1 — cell 9 — Asynchronous value iteration can stop after a single unchanged state and miscomputes global change. — Check a fresh global optimality residual or the maximum change over a complete sweep with every state covered.
-- [open] P1 — cell 11 — Prioritized sweeping retains historical maximum residuals and can omit needed updates. — Maintain current residuals, invalidate stale queue entries, and verify termination against a fresh global residual.
-- [open] P1 — cell 17 — Approximate policy evaluation stops at policy stability before values have converged. — Require a suitable value or optimality residual and distinguish modified from exact policy iteration.
-- [open] P1 — cell 5 — The planner ignores the advertised stochastic slipping dynamics. — Use the same stochastic transition distribution for planning and environment interaction or remove stochastic mode.
+- [fixed] P1 — cell 9 — Asynchronous value iteration can stop after a single unchanged state and miscomputes global change. — Stop on a fresh optimality residual over all states, checked after every n_states updates, and warn when the budget runs out.
+- [fixed] P1 — cell 11 — Prioritized sweeping retains historical maximum residuals and can omit needed updates. — Maintain current residuals, invalidate stale queue entries, and verify termination against a fresh global residual.
+- [fixed] P1 — cell 17 — Approximate policy evaluation stops at policy stability before values have converged. — Stop on the optimality residual over all states and distinguish modified from exact policy iteration.
+- [fixed] P1 — cell 5 — The planner ignores the advertised stochastic slipping dynamics. — Use the same stochastic transition distribution for planning and environment interaction.
 - [open] P2 — cell 6, 10, 19 — Runtime percentages and tabular size cutoffs lack an empirical basis. — Tie advice to measured memory, successor counts and backup costs and remove universal crossover numbers.
 
 ## [3a_mc_theory.ipynb](notebooks/3a_mc_theory.ipynb)
