@@ -141,10 +141,10 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [9b_ppo_practical.ipynb](notebooks/9b_ppo_practical.ipynb)
 
-- [open] P1 — cell 8, 10 — External time-limit truncation is treated as terminal for bootstrapping and the introductory task hides a reward-changing horizon. — Separate episode boundaries from bootstrap masks, bootstrap through external truncation, and include remaining time for a task-defined horizon.
-- [open] P1 — cell 8 — GAE uses the current value at a nonterminal boundary and lacks episode-boundary masks. — Supply next-state values and distinct termination, truncation and trace-continuation masks.
-- [open] P1 — cell 10 — PPO counts discarded episodes toward its rollout batch threshold. — Accumulate actual buffered transitions across episodes with boundary masks and final bootstrap values.
-- [open] P2 — cell 10–12 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
+- [fixed] P1 — cell 8, 10 — External time-limit truncation is treated as terminal for bootstrapping and the introductory task hides a reward-changing horizon. — Separate episode boundaries from bootstrap masks, bootstrap through external truncation, and include remaining time for a task-defined horizon.
+- [fixed] P1 — cell 8 — GAE uses the current value at a nonterminal boundary and lacks episode-boundary masks. — Supply next-state values and distinct termination, truncation and trace-continuation masks.
+- [fixed] P1 — cell 10 — PPO counts discarded episodes toward its rollout batch threshold. — Accumulate actual buffered transitions across episodes with boundary masks and final bootstrap values.
+- [fixed] P2 — cell 10–12 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
 - [open] P2 — cell 7–8 — GAE is introduced without its defining recurrence or boundary explanation. — Derive the discounted TD-error sum, explain finite-rollout values and masks, and distinguish advantages from value targets.
 
 ## [10a_continuous_control_theory.ipynb](notebooks/10a_continuous_control_theory.ipynb)
