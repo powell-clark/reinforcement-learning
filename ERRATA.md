@@ -164,14 +164,14 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 ## [11a_model_based_rl_theory.ipynb](notebooks/11a_model_based_rl_theory.ipynb)
 
 - [open] P1 — cell 5 — PlaNet is incorrectly described as using only deterministic latent dynamics. — Describe its recurrent state-space model's deterministic and stochastic components.
-- [open] P2 — cell 7 — The Dyna sketch performs value prediction without defining control or the evaluated policy. — Label it prediction-only with a target policy or implement action-value control as in the practical lesson.
+- [fixed] P2 — cell 7 — The Dyna sketch performs value prediction without defining control or the evaluated policy. — Label it prediction-only with a target policy or implement action-value control as in the practical lesson.
 - [open] P2 — cell 8 — Linear model-error accumulation is stated without assumptions. — Specify the error measure and stability assumptions or present linear growth only as a limited heuristic.
 
 ## [11b_model_based_practical.ipynb](notebooks/11b_model_based_practical.ipynb)
 
-- [open] P1 — cell 11 — MCTS discards path rewards and backs the same leaf suffix value into every ancestor. — Store traversed transitions and back up ancestor-specific discounted returns along the path.
-- [open] P1 — cell 13 — PUCT reuses root action priors at every depth and inherits the incorrect return backup. — Evaluate priors at each parent state, store them on that parent's edges, and correct path-return backup.
-- [open] P2 — cell 4 — Random-number generators and library models are not seeded consistently with the reproducibility advice. — Seed every relevant generator and distinguish independent training seeds from evaluation seeds.
+- [fixed] P1 — cell 11 — MCTS discards path rewards and backs the same leaf suffix value into every ancestor. — Store traversed transitions and back up ancestor-specific discounted returns along the path.
+- [fixed] P1 — cell 13 — PUCT reuses root action priors at every depth and inherits the incorrect return backup. — Evaluate priors at each parent state, store them on that parent's edges, and correct path-return backup.
+- [fixed] P2 — cell 4 — Random-number generators and library models are not seeded consistently with the reproducibility advice. — Seed every relevant generator and distinguish independent training seeds from evaluation seeds.
 
 ## [12a_marl_theory.ipynb](notebooks/12a_marl_theory.ipynb)
 
