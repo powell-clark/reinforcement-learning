@@ -63,10 +63,10 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [3b_mc_practical.ipynb](notebooks/3b_mc_practical.ipynb)
 
-- [open] P1 — cell 11 — Exploring starts invents Blackjack observations without initializing or resetting the environment. — Implement valid environment initialization or teach ε-soft control without fabricated starts.
-- [open] P1 — cell 11, 13 — Monte Carlo control repeatedly adds the final reward instead of accumulating the trajectory's rewards. — Store each transition's reward and reverse-accumulate those actual rewards.
-- [open] P1 — cell 17 — The random Blackjack baseline has integer keys while observations are tuples, making it always stick. — Use the existing random-policy callable and reassess comparative claims.
-- [open] P1 — cell 5 — Blackjack's showing-card range, bust reward and model availability are misstated. — Use showing cards 1–10 and bust reward −1 and distinguish unknown dynamics from a known model deliberately not used.
+- [fixed] P1 — cell 11 — Exploring starts invents Blackjack observations without initializing or resetting the environment. — Reset the environment for every episode, set a random reachable hand and showing card in the simulator, and record the observation the environment returns.
+- [fixed] P1 — cell 11, 13 — Monte Carlo control repeatedly adds the final reward instead of accumulating the trajectory's rewards. — Store each transition's reward and reverse-accumulate those actual rewards.
+- [fixed] P1 — cell 17 — The random Blackjack baseline has integer keys while observations are tuples, making it always stick. — Use the existing random-policy callable, print standard errors, and compute each comparison's verdict from the results.
+- [fixed] P1 — cell 5 — Blackjack's bust reward is printed as 0. — Print the bust reward as −1. The showing-card range and model availability are misstated in 3a cell 14, not in this cell.
 
 ## [4a_td_theory.ipynb](notebooks/4a_td_theory.ipynb)
 
