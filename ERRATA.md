@@ -190,8 +190,10 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [13b_exploration_practical.ipynb](notebooks/13b_exploration_practical.ipynb)
 
-- [open] P2 — cell 5, 11–12 — Repeating an identical deterministic evaluation is treated as 100 independent trials. — Report deterministic reachability per trained seed or introduce genuine variation before estimating a success distribution.
-- [open] P3 — cell 13 — The summary calls the implemented 14×14 maze a 12×12 maze. — Change the summary to 14×14.
+- [fixed] P1 — cell 8–9, 13 — Greedy ties always resolve to the first action, so the plain agent presses into a wall and the count bonus is wrongly credited with making the maze solvable. — Break ties at random, compare over several seeds, and report that the bonus lowers success in this maze.
+- [fixed] P1 — cell 0, 4–5, 13 — A random policy is said to essentially never reach the goal although the notebook measures that it sometimes does. — State the measured and exact success probabilities and seed the action sampler.
+- [fixed] P2 — cell 5, 11–12 — Repeating an identical deterministic evaluation is treated as 100 independent trials. — Report deterministic reachability per trained seed or introduce genuine variation before estimating a success distribution.
+- [fixed] P3 — cell 13 — The summary calls the implemented 14×14 maze a 12×12 maze. — Change the summary to 14×14.
 
 ## [14a_offline_rl_theory.ipynb](notebooks/14a_offline_rl_theory.ipynb)
 
