@@ -122,16 +122,16 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 ## [8a_policy_gradients_theory.ipynb](notebooks/8a_policy_gradients_theory.ipynb)
 
 - [open] P1 — cell 3 — The policy-gradient derivation defines Q using whole-trajectory return instead of reward-to-go. — Show cancellation of past rewards and define reward-to-go with the discounted occupancy and objective conventions.
-- [open] P1 — cell 4–5 — REINFORCE omits the discounted objective's outer γ^t factor and changes parameters during a rollout's gradient calculation. — Compute and sum discounted score terms using frozen rollout parameters before applying the update.
+- [open] P1 — cell 4–5 — (The code in cell 5 is fixed; the formula in cell 4 is not.) REINFORCE omits the discounted objective's outer γ^t factor and changes parameters during a rollout's gradient calculation. — Compute and sum discounted score terms using frozen rollout parameters before applying the update.
 - [open] P1 — cell 6 — A sampled TD error is equated exactly with the advantage function. — Use a conditional expectation for exact values and an approximation for learned-critic samples.
-- [open] P2 — cell 7 — The actor–critic class claims continuous control but implements only discrete softmax actions. — Restrict its description to discrete actions or implement a continuous distribution with its log-density gradient.
+- [fixed] P2 — cell 7 — The actor–critic class claims continuous control but implements only discrete softmax actions. — Restrict its description to discrete actions or implement a continuous distribution with its log-density gradient.
 
 ## [8b_policy_gradients_practical.ipynb](notebooks/8b_policy_gradients_practical.ipynb)
 
-- [open] P1 — cell 8 — External time-limit truncation is treated as terminal for bootstrapping and the introductory task hides a reward-changing horizon. — Separate episode boundaries from bootstrap masks, bootstrap through external truncation, and include remaining time for a task-defined horizon.
+- [fixed] P1 — cell 8 — External time-limit truncation is treated as terminal for bootstrapping and the introductory task hides a reward-changing horizon. — Separate episode boundaries from bootstrap masks, bootstrap through external truncation, and include remaining time for a task-defined horizon.
 - [open] P1 — cell 5 — The written actor loss penalizes entropy even though the implementation rewards it. — Subtract αH from the minimized actor loss.
-- [open] P1 — cell 8 — A2C discards every final partial rollout batch and may never learn from short episodes. — Flush partial batches at episode boundaries or retain a correctly masked buffer across episodes.
-- [open] P2 — cell 8–10 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
+- [fixed] P1 — cell 8 — A2C discards every final partial rollout batch and may never learn from short episodes. — Flush partial batches at episode boundaries or retain a correctly masked buffer across episodes.
+- [fixed] P2 — cell 8–10 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
 
 ## [9a_trpo_ppo_theory.ipynb](notebooks/9a_trpo_ppo_theory.ipynb)
 
