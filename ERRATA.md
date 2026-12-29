@@ -25,7 +25,7 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 - [fixed] P1 — cell 4 — Observations are treated as automatically sufficient Markov states. — Distinguish observations from states and include velocity information or chess rights, turn and draw history where needed.
 - [open] P1 — cell 4 — The Markov property is incorrectly presented as necessary and sufficient for computational tractability. — Explain its role in state-based value equations and acknowledge histories, recurrent policies and belief states without blanket scalability claims.
-- [fixed] P1 — cell 13 — The worked action backups omit discounting and are both labelled as state values. — Label them Q_V(S,Study) and Q_V(S,Relax), include γ = 0.9, and correct the Study result to −0.145.
+- [fixed] P1 — cell 13 — The worked action backups omit discounting and are both labelled as state values. — Label them Q(S, Study) and Q(S, Relax), include γ = 0.9, and use this MDP's optimal next-state values, which give Q(S, Study) = 42.105 and Q(S, Relax) = 38.895, so Study is better.
 - [open] P2 — cell 0–1 — Promised foundational sections, discount justification and the Recycling Robot example are absent. — Supply the material or revise the objectives and contents, explaining bounded rewards and γ < 1 before infinite-return convergence.
 
 ## [1b_mdp_practical.ipynb](notebooks/1b_mdp_practical.ipynb)
