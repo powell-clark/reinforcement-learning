@@ -149,16 +149,16 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [10a_continuous_control_theory.ipynb](notebooks/10a_continuous_control_theory.ipynb)
 
-- [open] P1 — cell 8 — The SAC critic loss differentiates through its bootstrap target. — Use target critics with detached targets and show target-network updates.
+- [fixed] P1 — cell 8 — The SAC critic loss differentiates through its bootstrap target. — Use target critics with detached targets and show target-network updates.
 - [open] P2 — cell 3–7 — Historical, ranking and deployment claims lack usable citations and scope. — Add original-paper and primary deployment references at the claims and specify the task, date and metric for rankings.
 - [open] P2 — cell 3 — The deterministic policy-gradient expression omits evaluation points and occupancy assumptions and misdescribes the action derivative. — State the chain rule at the actor's action with distribution and differentiability assumptions and distinguish practical off-policy updates.
 
 ## [10b_continuous_control_practical.ipynb](notebooks/10b_continuous_control_practical.ipynb)
 
-- [open] P1 — cell 10, 12 — External time-limit truncation is treated as terminal for bootstrapping and the introductory task hides a reward-changing horizon. — Separate episode boundaries from bootstrap masks, bootstrap through external truncation, and include remaining time for a task-defined horizon.
-- [open] P1 — cell 6 — TD3 target networks start from unrelated random weights. — Copy each online network's initial state into its corresponding target network.
-- [open] P1 — cell 6, 8, 10, 12 — Actor optimization, target actions and executed actions use inconsistent bounds and restrict Pendulum differently from the library baseline. — Use bounded actors scaled to the environment's action space consistently throughout training and execution.
-- [open] P2 — cell 10–14 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
+- [fixed] P1 — cell 10, 12 — External time-limit truncation is treated as terminal for bootstrapping and the introductory task hides a reward-changing horizon. — Separate episode boundaries from bootstrap masks, bootstrap through external truncation, and include remaining time for a task-defined horizon.
+- [fixed] P1 — cell 6 — TD3 target networks start from unrelated random weights. — Copy each online network's initial state into its corresponding target network.
+- [fixed] P1 — cell 6, 8, 10, 12 — Actor optimization, target actions and executed actions use inconsistent bounds and restrict Pendulum differently from the library baseline. — Use bounded actors scaled to the environment's action space consistently throughout training and execution.
+- [fixed] P2 — cell 10–14 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
 
 ## [11a_model_based_rl_theory.ipynb](notebooks/11a_model_based_rl_theory.ipynb)
 
