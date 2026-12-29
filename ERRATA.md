@@ -1,6 +1,6 @@
 # Errata and open findings
 
-These are findings from an independent academic review on 2026-10-22, and the author works through them as he studies the lessons.
+These are findings from an independent academic review on 2026-10-22. Code errors are corrected one lesson per pull request, and the author works through the explanations as he studies the lessons.
 
 Cell numbers are zero-based and retained from the review; grouped findings appear under every affected notebook, while repository documents retain their original line numbers.
 
@@ -25,16 +25,16 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 - [fixed] P1 — cell 4 — Observations are treated as automatically sufficient Markov states. — Distinguish observations from states and include velocity information or chess rights, turn and draw history where needed.
 - [open] P1 — cell 4 — The Markov property is incorrectly presented as necessary and sufficient for computational tractability. — Explain its role in state-based value equations and acknowledge histories, recurrent policies and belief states without blanket scalability claims.
-- [open] P1 — cell 13 — The worked action backups omit discounting and are both labelled as state values. — Label them Q_V(S,Study) and Q_V(S,Relax), include γ = 0.9, and correct the Study result to −0.145.
+- [fixed] P1 — cell 13 — The worked action backups omit discounting and are both labelled as state values. — Label them Q_V(S,Study) and Q_V(S,Relax), include γ = 0.9, and correct the Study result to −0.145.
 - [open] P2 — cell 0–1 — Promised foundational sections, discount justification and the Recycling Robot example are absent. — Supply the material or revise the objectives and contents, explaining bounded rewards and γ < 1 before infinite-return convergence.
 
 ## [1b_mdp_practical.ipynb](notebooks/1b_mdp_practical.ipynb)
 
-- [open] P1 — cell 11 — Policy improvement compares against an empty dictionary rather than the previous policy and can falsely announce convergence. — Pass the previous policy, compare its actions, return a convergence flag, and evaluate the returned policy.
+- [fixed] P1 — cell 11 — Policy improvement compares against an empty dictionary rather than the previous policy and can falsely announce convergence. — Pass the previous policy, compare its actions, return a convergence flag, and evaluate the returned policy.
 - [open] P1 — cell 4 — Slippery FrozenLake is incorrectly described as a one-third chance of random movement. — Describe equal probabilities for intended and perpendicular directions, including boundary collisions.
-- [open] P1 — cell 35 — Zero discount is incorrectly said to make any policy reach the goal. — Explain immediate-reward ties and the differing long-term outcomes of tied actions.
+- [fixed] P1 — cell 35 — Zero discount is incorrectly said to make any policy reach the goal. — Explain immediate-reward ties and the differing long-term outcomes of tied actions.
 - [open] P1 — cell 20 — The neural DQN baseline is misidentified as tabular Q-learning and dynamic programming. — Describe it as model-free learning from sampled transitions and contrast its information with model-based planning.
-- [open] P2 — cell 21, 25 — Evaluation measures capped undiscounted success rather than the stationary discounted objective solved by planning. — State the difference, report discounted returns, and match horizons before claiming an empirical optimum.
+- [fixed] P2 — cell 21, 25 — Evaluation measures capped undiscounted success rather than the stationary discounted objective solved by planning. — State the difference, report discounted returns, and match horizons before claiming an empirical optimum.
 
 ## [2a_dp_theory.ipynb](notebooks/2a_dp_theory.ipynb)
 
