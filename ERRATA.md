@@ -180,9 +180,12 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 ## [12b_marl_practical.ipynb](notebooks/12b_marl_practical.ipynb)
 
 - [open] P1 — cell 10 — Separate actor parameters and no weight sharing are falsely required for CTDE. — Explain that CTDE concerns information available during training and execution and permits shared actor parameters.
-- [open] P2 — cell 14–15 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
+- [fixed] P2 — cell 14–15 — Unmatched training and evaluation protocols are presented as implementation validation. — Evaluate frozen policies with matched protocols, call unmatched comparisons demonstrations, and validate implementations independently.
 - [open] P2 — cell 10–11 — CTDE prose describes episodic Monte Carlo updates while the code performs per-step TD updates. — Explain the implemented TD target and centralized baseline and remove the obsolete whole-episode description.
 - [open] P3 — cell 10 — Stray generated cell markup appears in teaching prose. — Remove the markup.
+- [fixed] P1 — cell 8 — The last transition and reward of every episode are dropped, so no terminal transition is ever stored. — Loop over the agents that acted, and mark a transition terminal only when every evader is caught.
+- [fixed] P1 — cell 11, 14 — The 100-cycle time limit is treated as terminal in the centralized critic and in PPO. — Bootstrap from the last observation unless every evader is caught.
+- [fixed] P1 — cell 14–15 — The summary says both learned methods clearly beat random, against the output above it. — State what the matched evaluation of this run shows, with standard errors.
 
 ## [13a_exploration_theory.ipynb](notebooks/13a_exploration_theory.ipynb)
 
