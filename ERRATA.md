@@ -70,14 +70,14 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [4a_td_theory.ipynb](notebooks/4a_td_theory.ipynb)
 
-- [open] P1 — cell 6–7 — The DP/MC/TD explanation confuses expected and sampled backups and invents a universal bias–variance sweet spot. — Separate sampling from bootstrapping, qualify conditional target bias, and remove the unsupported curves.
-- [open] P1 — cell 8, 11, 13 — TD convergence and rate guarantees are generalized beyond their assumptions. — State separate tabular prediction, Sarsa and Q-learning conditions and remove universal rates and arbitrary-behavior claims.
-- [open] P1 — cell 8, 10 — Sarsa is assigned intrinsic safety and systematic underestimation while the optimal cliff route is misdescribed. — Explain exploratory-policy returns and route choice without safety guarantees or a route through the cliff.
+- [fixed] P1 — cell 6–7 — The DP/MC/TD explanation confuses expected and sampled backups and invents a universal bias–variance sweet spot. — Separate sampling from bootstrapping, qualify conditional target bias, and remove the unsupported curves.
+- [fixed] P1 — cell 8, 11, 13 — TD convergence and rate guarantees are generalized beyond their assumptions. — State separate tabular prediction, Sarsa and Q-learning conditions and remove universal rates and arbitrary-behavior claims.
+- [fixed] P1 — cell 8, 10 — Sarsa is assigned intrinsic safety and systematic underestimation while the optimal cliff route is misdescribed. — Explain exploratory-policy returns and route choice without safety guarantees or a route through the cliff.
 
 ## [4b_td_practical.ipynb](notebooks/4b_td_practical.ipynb)
 
-- [open] P1 — cell 0, 13 — Sarsa is assigned intrinsic safety and systematic underestimation while the optimal cliff route is misdescribed. — Explain exploratory-policy returns and route choice without safety guarantees or a route through the cliff.
-- [open] P2 — cell 12 — The sensitivity plot measures state zero rather than the actual CliffWalking start. — Use the reset state or documented start index and label the measured value accordingly.
+- [fixed] P1 — cell 0, 13 — Sarsa is assigned intrinsic safety and systematic underestimation while the optimal cliff route is misdescribed. — Explain exploratory-policy returns and route choice without safety guarantees or a route through the cliff.
+- [fixed] P2 — cell 12 — The sensitivity plot measures state zero rather than the actual CliffWalking start. — Use the reset state or documented start index and label the measured value accordingly.
 
 ## [5a_nstep_eligibility.ipynb](notebooks/5a_nstep_eligibility.ipynb)
 
