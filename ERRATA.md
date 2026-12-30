@@ -163,9 +163,9 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [11a_model_based_rl_theory.ipynb](notebooks/11a_model_based_rl_theory.ipynb)
 
-- [open] P1 — cell 5 — PlaNet is incorrectly described as using only deterministic latent dynamics. — Describe its recurrent state-space model's deterministic and stochastic components.
+- [fixed] P1 — cell 5 — PlaNet is incorrectly described as using only deterministic latent dynamics. — Describe its recurrent state-space model's deterministic and stochastic components.
 - [fixed] P2 — cell 7 — The Dyna sketch performs value prediction without defining control or the evaluated policy. — Label it prediction-only with a target policy or implement action-value control as in the practical lesson.
-- [open] P2 — cell 8 — Linear model-error accumulation is stated without assumptions. — Specify the error measure and stability assumptions or present linear growth only as a limited heuristic.
+- [fixed] P2 — cell 8 — Linear model-error accumulation is stated without assumptions. — Specify the error measure and stability assumptions or present linear growth only as a limited heuristic.
 
 ## [11b_model_based_practical.ipynb](notebooks/11b_model_based_practical.ipynb)
 
