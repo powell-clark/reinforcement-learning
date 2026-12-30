@@ -118,6 +118,23 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/jupyter notebook notebooks/
 ```
 
+## Checking the lessons
+
+One command gives a notebook a pass or a fail, with no window, browser tab or Google account. It needs
+[uv](https://docs.astral.sh/uv/) and Chrome or Chromium.
+
+```bash
+uv run scripts/lessons/check_lessons.py 9            # both notebooks of Lesson 9
+uv run scripts/lessons/check_lessons.py 9b --prove   # plant known faults; the tests must catch each one
+uv run scripts/lessons/check_lessons.py 2a --rev REV # a notebook as it was at an earlier revision
+uv run tests/lessons/test_checker.py                 # test the checker itself
+```
+
+A notebook passes when it runs top to bottom in a new environment built from
+[Colab's published package list](https://github.com/googlecolab/backend-info), its known-answer tests in
+`tests/lessons/` pass, and its formulas, figures and saved results show properly. A pass does not show that the
+explanations are true; a reviewer still has to check those.
+
 ## References
 
 - Sutton and Barto, *Reinforcement Learning: An Introduction* (2nd edition)

@@ -1,0 +1,36 @@
+# Packages Colab ships that a lesson may import, or that affect what pip installs on top of them.
+# Versions come from colab-pip-freeze.txt. A package Colab does not ship must not be added here:
+# the notebook has to install it, as it would have to on Colab.
+ale-py
+cloudpickle
+gymnasium
+imageio
+imageio-ffmpeg
+ipykernel
+ipython
+ipywidgets
+matplotlib
+moviepy
+networkx
+numpy
+opencv-python
+pandas
+pillow
+pip
+plotly
+protobuf
+psutil
+pygame
+pyopengl
+requests
+rich
+scikit-learn
+scipy
+seaborn
+setuptools
+tensorboard
+torch
+torchvision
+tqdm
+wandb
+websockets
