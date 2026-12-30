@@ -82,18 +82,18 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 ## [5a_nstep_eligibility.ipynb](notebooks/5a_nstep_eligibility.ipynb)
 
 - [open] P1 — cell 4 — Overlapping n-step TD is incorrectly said to update only every n steps. — Distinguish the initial n-step delay from the subsequent one-update-per-timestep frequency.
-- [open] P1 — cell 5–6, 20 — Trace recursions are mislabelled and ordinary online TD(λ) is equated exactly with offline λ-returns. — Label the backward view correctly, retain offline equivalence qualifications, distinguish true-online methods, and note γ decay at λ = 1.
+- [open] P1 — cell 5–6, 22 — Trace recursions are mislabelled and ordinary online TD(λ) is equated exactly with offline λ-returns. — Label the backward view correctly, retain offline equivalence qualifications, distinguish true-online methods, and note γ decay at λ = 1.
 
 ## [5b_nstep_eligibility_practical.ipynb](notebooks/5b_nstep_eligibility_practical.ipynb)
 
-- [open] P1 — cell 0, 4, 6, 8 — The supplied true values assume different boundary rewards and discounting from the implemented random walk. — Solve the implemented discounted value equations and recalculate every reported mean-squared error.
-- [open] P1 — cell 6 — A state-value prediction function under random actions is called Sarsa(λ). — Rename it TD(λ) prediction or implement action values, selected next actions and state–action traces.
-- [open] P1 — cell 10 — MountainCar's greedy action sums all weights and ignores the current state. — Select current and next actions using each action's weights dotted with the corresponding state features.
-- [open] P1 — cell 10 — The MountainCar tile coder aliases tilings and scales position and velocity incorrectly. — Normalize coordinates, use offsets in tile widths, and allocate disjoint indices to each tiling.
+- [fixed] P1 — cell 0, 4, 6, 8 — The supplied true values assume different boundary rewards and discounting from the implemented random walk. — Solve the implemented discounted value equations and recalculate every reported mean-squared error.
+- [fixed] P1 — cell 6 — A state-value prediction function under random actions is called Sarsa(λ). — Rename it TD(λ) prediction or implement action values, selected next actions and state–action traces.
+- [fixed] P1 — cell 10 — MountainCar's greedy action sums all weights and ignores the current state. — Select current and next actions using each action's weights dotted with the corresponding state features.
+- [fixed] P1 — cell 10 — The MountainCar tile coder aliases tilings and scales position and velocity incorrectly. — Normalize coordinates, use offsets in tile widths, and allocate disjoint indices to each tiling.
 - [open] P1 — cell 11–13 — Ordinary DQN is conflated with quantile-regression DQN, Double Q-learning and eligibility traces. — Identify the actual baseline and distinguish replay and target networks from quantiles, double estimation and λ-returns.
 - [open] P1 — cell 13 — Replacing traces are incorrectly described as permitting only one visit per state per episode. — Explain that revisits reset a trace to one while subsequent visits and updates remain possible.
-- [open] P1 — cell 10 — Several interaction loops discard truncation and may step beyond episode boundaries. — Read both termination and truncation flags, stop on either, and preserve their distinct bootstrap treatment.
-- [open] P2 — cell 6 — Random-number generators and library models are not seeded consistently with the reproducibility advice. — Seed every relevant generator and distinguish independent training seeds from evaluation seeds.
+- [fixed] P1 — cell 10 — Several interaction loops discard truncation and may step beyond episode boundaries. — Read both termination and truncation flags, stop on either, and preserve their distinct bootstrap treatment.
+- [fixed] P2 — cell 6 — Random-number generators and library models are not seeded consistently with the reproducibility advice. — Seed every relevant generator and distinguish independent training seeds from evaluation seeds.
 
 ## [6a_function_approximation.ipynb](notebooks/6a_function_approximation.ipynb)
 
