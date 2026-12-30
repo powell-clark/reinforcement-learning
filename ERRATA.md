@@ -56,10 +56,10 @@ Distinct review findings: P1 — 75 open, 4 fixed; P2 — 27 open, 0 fixed; P3 �
 
 ## [3a_mc_theory.ipynb](notebooks/3a_mc_theory.ipynb)
 
-- [open] P1 — cell 6–7 — Every-visit Monte Carlo is incorrectly described as finite-sample unbiased and uniformly faster. — State consistency assumptions separately from finite-sample bias and avoid universal variance or speed rankings.
-- [open] P1 — cell 11 — The ε-greedy performance bound can require values above optimal and fixed ε is said to guarantee coverage. — Remove the false theorem, explain ε-soft optimization, and state explicit GLIE conditions for unrestricted optimality.
-- [open] P1 — cell 13 — Self-normalized importance sampling is labelled unbiased and confused with ordinary sampling. — Contrast the two estimators, identify finite-sample bias, and state support and zero-denominator conditions.
-- [open] P1 — cell 14 — Blackjack's showing-card range, bust reward and model availability are misstated. — Use showing cards 1–10 and bust reward −1 and distinguish unknown dynamics from a known model deliberately not used.
+- [fixed] P1 — cell 6–7 — Every-visit Monte Carlo is incorrectly described as finite-sample unbiased and uniformly faster. — State consistency assumptions separately from finite-sample bias and avoid universal variance or speed rankings.
+- [fixed] P1 — cell 11 — The ε-greedy performance bound can require values above optimal and fixed ε is said to guarantee coverage. — Remove the false theorem, explain ε-soft optimization, and state explicit GLIE conditions for unrestricted optimality.
+- [fixed] P1 — cell 13 — Self-normalized importance sampling is labelled unbiased and confused with ordinary sampling. — Contrast the two estimators, identify finite-sample bias, and state support and zero-denominator conditions.
+- [fixed] P1 — cell 14 — Blackjack's showing-card range, bust reward and model availability are misstated. — Use showing cards 1–10 and bust reward −1 and distinguish unknown dynamics from a known model deliberately not used.
 
 ## [3b_mc_practical.ipynb](notebooks/3b_mc_practical.ipynb)
 
